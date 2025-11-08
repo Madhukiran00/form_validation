@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/form_validation/static/css/main.bd833a66.css",
-    "main.js": "/form_validation/static/js/main.faa635fe.js",
+    "main.js": "/form_validation/static/js/main.2e70f44a.js",
     "index.html": "/form_validation/index.html",
     "main.bd833a66.css.map": "/form_validation/static/css/main.bd833a66.css.map",
-    "main.faa635fe.js.map": "/form_validation/static/js/main.faa635fe.js.map"
+    "main.2e70f44a.js.map": "/form_validation/static/js/main.2e70f44a.js.map"
   },
   "entrypoints": [
     "static/css/main.bd833a66.css",
-    "static/js/main.faa635fe.js"
+    "static/js/main.2e70f44a.js"
   ]
 }
